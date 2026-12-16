@@ -65,13 +65,13 @@ export default function Home() {
           </div>
         ) : null}
       </div>
-      <div className="flex flex-col items-start justify-center w-full h-full">
+      {/* <div className="flex flex-col items-start justify-center w-full h-full">
         <div className="text-lg text-white">Songs I am currently listening to</div>
         <div className="pointer-events-auto overflow-x-hidden w-full h-[300px] mt-[-40px]">
           <CircularGallery bend={0} textColor="#ffffff" borderRadius={0.05} scrollEase={0.02} />
         </div>
 
-      </div>
+      </div> */}
 
 
     </div>

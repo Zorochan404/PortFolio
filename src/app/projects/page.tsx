@@ -4,8 +4,54 @@ import { useState } from "react";
 
 export default function Projects() {
     const projects = [
+        
+
         {
-            "id": 1,
+            id: 1,
+            name: "ToughCAD",
+            description:
+                "Developed an e-commerce module supporting large file uploads and automated PDF post-processing workflows. Integrated shipping APIs and fulfillment automation. Contributed to generating £250k+ in annual revenue through the platform.",
+            image:
+                "/toughcad.png",
+            imageAlt: "ToughCAD App",
+            techStack: [
+                "React",
+                "Next.js",
+                "cloudinary",
+                "Drizzle ORM",
+                "PostgreSQL",
+                "Redis",
+                "NeonDB",
+                "Node.js",
+                "Express.js",
+                "Git",
+            ],
+            freelance: true,
+            featured: false,
+            link: "https://toughcad.co.uk/"
+        },
+        {
+            "id": 2,
+            "name": "NAVA Ring",
+            "description": "Developed backend systems integrating wearable smart ring data. Implemented metric processing logic and AI-powered recommendations using OpenAI APIs.",
+            "image": "/navaring.png",
+            "imageAlt": "Homepage of Hear-U",
+            "techStack": [
+                "React",
+                "Next.js",
+                "Drizzle ORM",
+                "PostgreSQL",
+                "Redis",
+                "OpenAI API",
+                "Gemini Flash 2",
+                "Gemini Embedding"
+            ],
+            "link": "https://navaring.com/",
+            "featured": false
+        },
+
+        {
+            "id": 3,
             "name": "Inframe School Official Website",
             "description": "Built a custom CMS from scratch for efficient content management, ensuring easy updates for admins.",
             "image": "/inframe.png",
@@ -28,7 +74,7 @@ export default function Projects() {
         },
 
         {
-            id: 2,
+            id: 4,
             name: "Frint",
             description:
                 "It is a platform that connects students and freshers with internships and online training programs",
@@ -47,67 +93,7 @@ export default function Projects() {
             link: "https://www.frint.in/",
             featured: true,
         },
-
-        {
-            id: 3,
-            name: "AdventureCarz App",
-            description:
-                "This has three full-stack mobile apps for AdventureCarz, a car rental company. It is a platform that allows users to rent cars from the company.",
-            image:
-                "/adventurecarz.png",
-            imageAlt: "AdventureCarz App",
-            techStack: [
-                "Flutter",
-                "Getx",
-                "cloudinary",
-                "Drizzle ORM",
-                "PostgreSQL",
-                "Redis",
-                "NeonDB",
-                "Node.js",
-                "Express.js",
-                "Git",
-            ],
-            freelance: true,
-            featured: false,
-        },
-        {
-            "id": 4,
-            "name": "Hear-U",
-            "description": "HearU is an AI-powered mental health platform offering mood tracking, personalized wellness tasks, and peer connections.",
-            "image": "/hear-u.png",
-            "imageAlt": "Homepage of Hear-U",
-            "techStack": [
-                "Flutter",
-                "Hono",
-                "Drizzle ORM",
-                "PostgreSQL",
-                "Redis",
-                "DeepSeek R1",
-                "Gemini Flash 2",
-                "Gemini Embedding"
-            ],
-            "link": "https://res.cloudinary.com/dobngibkc/video/upload/v1755368139/hearu-main_lixamr.mp4",
-            "featured": false
-        },
-
-        {
-            id: 5,
-            name: "Lyntra E-commerce",
-            description:
-                "Developed a responsive and interactive website for an e-commerce platform.",
-            image:
-                "/Lyntra.png",
-            imageAlt: "Lyntra homepage",
-            techStack: [
-                "Next.js",
-                "TailwindCSS",
-                "Typescript",
-                "Git",
-            ],
-            link: "https://lyntra.vercel.app/",
-            featured: false,
-        },
+        
 
     ];
 
